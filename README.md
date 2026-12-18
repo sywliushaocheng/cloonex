@@ -1,4 +1,6 @@
 # Cloonex
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sywliushaocheng-cloonex-c1f21650/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sywliushaocheng-cloonex-c1f21650)
+
 
 **Local project memory for AI coding tools, through MCP. Keep the intent. Recover the reason. Check what changed.**
 

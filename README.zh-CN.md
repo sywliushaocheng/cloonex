@@ -1,4 +1,6 @@
 # Cloonex
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sywliushaocheng-cloonex-c1f21650/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sywliushaocheng-cloonex-c1f21650)
+
 
 **通过 MCP 为 AI 编程工具提供可追溯的本地项目知识库：记住开发要求、找回关键决定、检查关联代码是否变化。**
 
